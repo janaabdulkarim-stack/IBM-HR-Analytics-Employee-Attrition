@@ -1,46 +1,52 @@
 # IBM HR Analytics — Employee Attrition Analysis
 
 ## Project Overview
-An exploratory data analysis project using the IBM HR Analytics Employee Attrition dataset to investigate workforce patterns associated with employee attrition. The project includes data quality checks, exploratory analysis, selected multivariate comparisons, and visualizations. A Power BI dashboard is planned as the next stage.
+
+An end-to-end data analysis project using the IBM HR Analytics Employee Attrition dataset to explore workforce patterns and identify factors associated with employee attrition.
+
+The project combines Python-based exploratory data analysis with an interactive Power BI dashboard to transform employee data into meaningful insights and visual reports.
 
 ## Dataset
+
 - 1,470 employee records
 - 35 original columns
 - Target variable: `Attrition`
 
-The dataset is not included in this repository at this stage. Download it from the original dataset source and place the CSV file in the `data/` directory, or upload it when prompted if running the notebook in Google Colab. Check the dataset's terms before redistributing the raw file.
+The dataset is not included in this repository. Download it from the original dataset source and place the CSV file in the `data/` directory, or upload it when prompted if running the notebook in Google Colab. Check the dataset's terms before redistributing the raw file.
 
-## Tools
-- Python
-- Pandas
-- Matplotlib
-- Google Colab / Jupyter Notebook
-- Power BI (planned)
+## Tools & Technologies
 
-## Repository Structure
-```text
-IBM-HR-Analytics-Employee-Attrition/
-├── data/                  # Add the dataset here if redistribution is permitted
-├── notebooks/
-│   └── IBM_HR_Employee_Attrition_Analysis.ipynb
-├── power-bi/              # Dashboard files and preview (to be added)
-└── README.md
-```
+- **Python** — Data analysis
+- **Pandas** — Data cleaning and manipulation
+- **Matplotlib** — Data visualization
+- **Google Colab / Jupyter Notebook** — Analysis environment
+- **Microsoft Power BI** — Interactive dashboard and data visualization
+
 
 ## Analysis Workflow
+
 1. Understand the dataset and target variable.
-2. Check missing values, duplicate records, and non-informative columns.
-3. Explore attrition patterns across employee and job characteristics.
+2. Assess data quality, including missing values, duplicates, and non-informative columns.
+3. Explore employee attrition patterns across demographic and job-related characteristics.
 4. Compare selected variables to examine overlapping relationships.
-5. Summarize findings and limitations.
+5. Develop an interactive Power BI dashboard to visualize key metrics and findings.
+6. Summarize insights and analytical limitations.
 
 ## Key Findings
-The notebook reports an overall attrition rate of approximately 16.1%. Higher attrition rates were observed in several groups, including employees working overtime, younger employees, and employees with shorter tenure. These are descriptive associations in this dataset, not evidence of causation.
+
+The analysis reports an overall attrition rate of approximately 16.1%.
+
+Higher attrition rates were observed among several employee groups, including those working overtime, younger employees, and employees with shorter tenure.
+
+These findings represent descriptive associations within the dataset and should not be interpreted as evidence of causation.
 
 ## Project Status
-- [x] Python data quality assessment and exploratory analysis
+
+- [x] Data quality assessment using Python
+- [x] Exploratory data analysis
 - [x] Selected multivariate comparisons
-- [ ] Power BI dashboard
+- [x] Interactive Power BI dashboard
 
 ## Limitations
-The analysis is observational and cannot establish why an individual employee left or prove causal relationships. Further statistical analysis would be needed to estimate independent effects.
+
+This is an observational analysis based on a single dataset. The findings cannot establish why an individual employee left or prove causal relationships. Further statistical analysis would be required to estimate the independent effects of different factors.
